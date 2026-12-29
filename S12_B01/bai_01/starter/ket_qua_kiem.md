@@ -1,8 +1,8 @@
 # Phiếu kết quả đo trang cũ
 
 Họ tên: Đỗ Minh Ngọc
-Lớp: ...
-Trình duyệt và phiên bản (chrome://version hoặc edge://version): ...
+Lớp: CNTT2
+Trình duyệt và phiên bản (chrome://version hoặc edge://version): chrome://version
 
 | Việc đo (chế độ thiết bị, 390 px) | Kết quả bạn thấy |
 |---|---|
